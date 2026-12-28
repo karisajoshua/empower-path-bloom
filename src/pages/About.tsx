@@ -42,19 +42,15 @@ const About = () => {
         <section className="py-20 border-b border-white/10">
             <div className="container mx-auto px-4 max-w-6xl">
             <h2 className="text-3xl font-bold mb-8 text-white">My Story</h2>
-            <div className="flex flex-col md:flex-row gap-10 items-stretch">
+            <div className="flex flex-col md:flex-row gap-10 items-center">
               {/* Image with dark blend */}
               <div className="relative w-full md:w-[420px] lg:w-[480px] flex-shrink-0 mx-auto md:mx-0">
-                <div className="relative overflow-hidden rounded-lg h-full">
+                <div className="relative">
                   <img
-                    src="/BRAND%20PHOTO%20RED.jpeg"
+                    src="/caroline-about-cutout.webp"
                     alt="Caroline Kitumbui, Career and Personal Development Advocate"
-                    className="w-full h-full object-cover object-top"
+                    className="block w-full h-auto object-contain [mask-image:linear-gradient(to_bottom,black_0%,black_87%,transparent_100%)]"
                   />
-                  {/* Gradient overlays for seamless dark blend */}
-                  <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black" />
-                  <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-black/60 hidden md:block" />
-                  <div className="absolute inset-0 rounded-lg ring-1 ring-white/10" />
                 </div>
               </div>
               {/* Text */}

@@ -5,7 +5,6 @@ import { Link } from 'react-router-dom';
 const HeroSection = () => {
   return (
     <section className="relative min-h-screen bg-black flex items-center pt-20 md:pt-32">
-      <div className="absolute inset-0 bg-[url('/CURRENT%20BRAND%20PHOTO.jpeg')] bg-cover bg-right opacity-5"></div>
       
       <div className="container mx-auto px-4 z-10">
         <div className="flex flex-col lg:flex-row items-center justify-between gap-12">
@@ -37,11 +36,11 @@ const HeroSection = () => {
             </div>
           </div>
           
-          <div className="lg:w-1/2 relative">
+          <div className="w-full lg:w-1/2 relative">
             <img 
-              src="/CURRENT%20BRAND%20PHOTO.jpeg" 
+              src="/caroline-home-cutout.webp" 
               alt="Caroline Kitumbui" 
-              className="w-full h-auto object-contain rounded-2xl"
+              className="block w-full h-auto object-contain [mask-image:linear-gradient(to_bottom,black_0%,black_88%,transparent_100%)]"
             />
           </div>
         </div>
