@@ -2,7 +2,6 @@
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import { GraduationCap, Target, Shield, Heart, Sparkles, Award, BookOpen, Users } from 'lucide-react';
-import carolImage from '@/assets/carol-nobg.png';
 import { Link } from 'react-router-dom';
 
 const About = () => {
@@ -48,9 +47,9 @@ const About = () => {
               <div className="relative w-full md:w-[420px] lg:w-[480px] flex-shrink-0 mx-auto md:mx-0">
                 <div className="relative overflow-hidden rounded-lg h-full">
                   <img
-                    src={carolImage}
+                    src="/BRAND%20PHOTO%20RED.jpeg"
                     alt="Caroline Kitumbui, Career and Personal Development Advocate"
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                   {/* Gradient overlays for seamless dark blend */}
                   <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black" />

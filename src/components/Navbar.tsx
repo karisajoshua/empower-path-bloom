@@ -28,9 +28,9 @@ const Navbar = () => {
         <div className="flex justify-between items-center">
           <Link to="/" className="flex items-center">
             <img 
-              src="https://mcxyewupdzxikmzifqtr.supabase.co/storage/v1/object/public/ckc//logo.png" 
+              src="/caroline-signature.png" 
               alt="Caroline Kitumbui Logo" 
-              className="h-16 w-auto"
+              className="h-12 w-auto max-w-[170px] object-contain brightness-0 invert lg:max-w-[220px] lg:h-16"
             />
           </Link>
 

@@ -11,9 +11,9 @@ const Footer = () => {
           <div>
             <Link to="/" className="inline-block mb-6">
               <img 
-                src="https://mcxyewupdzxikmzifqtr.supabase.co/storage/v1/object/public/ckc//logo.png" 
+                src="/caroline-signature.png" 
                 alt="Caroline Kitumbui Logo" 
-                className="h-12"
+                className="h-12 w-auto max-w-full object-contain brightness-0 invert"
               />
             </Link>
             <p className="text-gray-400 mb-6">
